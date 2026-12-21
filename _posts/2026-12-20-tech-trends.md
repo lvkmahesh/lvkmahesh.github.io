@@ -1,3 +1,7 @@
+---
+layout: post
+title: "AI Tech Daily - 2026-12-20"
+---
 # AI & Tech Daily — Sunday, 20 Dec 2026
 
 **Today in three lines** — OpenAI's own study found its researchers were unsure what Codex had done on their behalf 43% of the time. The UK privacy regulator reprimanded HMRC over a breach exposing 8.5 million records, which victims were reportedly never told about. The FAA is quietly planning to let AI direct high-altitude aircraft, according to the New York Times.
