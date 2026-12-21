@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI Tech Daily - 2026-12-20"
+title: "AI-Tech-Daily - 2026-12-20"
 ---
 # AI & Tech Daily — Sunday, 20 Dec 2026
 
